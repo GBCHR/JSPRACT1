@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="css/style.css" rel="stylesheet">
+        <script src = "js/validar4.js"></script>
+    <title>Ejercicio4</title>
+</head>
+<body>
+
+       <form id = "formCalificaciones">
+        <label>Ingresa las Calificaciones de tus parciales</label>
+        <input type = "number" id = "parcialUno"  min = "0"  max = "10">
+        <input type = "number" id = "parcialDos" min = "0"  max = "10">
+        <input type = "number" id = "parcialTres" min = "0"  max = "10">
+
+        <br> <br>
+
+        <label>Ingresa la calificacion de tú exámen parcial</label>
+        <input type = "number" id = "examen" min = "0"  max = "10">
+
+        <br><br>
+
+        <label>Ingresa la calificación de tu trabajo final</label>
+        <input type = "number" id = "trabajo" min = "0"  max = "10"> 
+
+        <button type = "submit"> Calcula la calificación</button>
+       </form>
+       
+
+       <h2 id = "Resultado"></h2>
+
+               <input class="boton" type="button" id="enviar" value="Siguiente Ejercicio" onclick="location.href='p5.html'">
+
+</body>
+</html>
